@@ -1,0 +1,1 @@
+Collects and prints all functions from the code in the file "input.txt". Demonstrates traversing an AST tree using its direct traversal. Sometimes it's a more efficient way to traverse the AST tree than using the pattern "visitor". See the main code that traverses the AST tree in the file "function_collector.cpp".

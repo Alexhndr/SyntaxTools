@@ -1,1 +1,8 @@
+build/
+examples/build-function_collector-Desktop_Qt_5_12_0_MinGW_64_bit-Release/
+examples/build-identifier_collector-Desktop_Qt_5_12_0_MinGW_64_bit-Release/
+examples_tmp/
+gtest/
+tests_tmp/
 *.pro.user
+commands.txt

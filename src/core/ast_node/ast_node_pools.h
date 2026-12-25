@@ -1,0 +1,83 @@
+#ifndef SYNTAX_TOOLS_SRC_CORE_AST_NODE_AST_NODE_POOLS_H
+#define SYNTAX_TOOLS_SRC_CORE_AST_NODE_AST_NODE_POOLS_H
+
+
+#include "../common/object_pool.h"
+#include "ast_nodes.h"
+
+
+stObjectPool<stAnAddHandlerStatement>& stGetAstNodePoolAddHandlerStatement();
+stObjectPool<stAnAddSubExpression>& stGetAstNodePoolAddSubExpression();
+stObjectPool<stAnAnnotation>& stGetAstNodePoolAnnotation();
+stObjectPool<stAnArgumentListFragment>& stGetAstNodePoolArgumentListFragment();
+stObjectPool<stAnArgumentListFragmentElement>& stGetAstNodePoolArgumentListFragmentElement();
+stObjectPool<stAst>& stGetAstNodePoolAst();
+stObjectPool<stAnAwaitExpression>& stGetAstNodePoolAwaitExpression();
+stObjectPool<stAnAwaitStatement>& stGetAstNodePoolAwaitStatement();
+stObjectPool<stAnBlock>& stGetAstNodePoolBlock();
+stObjectPool<stAnBlockElement>& stGetAstNodePoolBlockElement();
+stObjectPool<stAnBreakStatement>& stGetAstNodePoolBreakStatement();
+stObjectPool<stAnCallExpression>& stGetAstNodePoolCallExpression();
+stObjectPool<stAnCallStatement>& stGetAstNodePoolCallStatement();
+stObjectPool<stAnComparisonExpression>& stGetAstNodePoolComparisonExpression();
+stObjectPool<stAnCompilationDirective>& stGetAstNodePoolCompilationDirective();
+stObjectPool<stAnConditionalExpression>& stGetAstNodePoolConditionalExpression();
+stObjectPool<stAnConjunctionExpression>& stGetAstNodePoolConjunctionExpression();
+stObjectPool<stAnContinueStatement>& stGetAstNodePoolContinueStatement();
+stObjectPool<stAnDisjunctionExpression>& stGetAstNodePoolDisjunctionExpression();
+stObjectPool<stAnExecuteStatement>& stGetAstNodePoolExecuteStatement();
+stObjectPool<stAnExpression>& stGetAstNodePoolExpression();
+stObjectPool<stAnForEachLoop>& stGetAstNodePoolForEachLoop();
+stObjectPool<stAnForToLoop>& stGetAstNodePoolForToLoop();
+stObjectPool<stAnFuncProcInterception>& stGetAstNodePoolFuncProcInterception();
+stObjectPool<stAnFunctionBlock>& stGetAstNodePoolFunctionBlock();
+stObjectPool<stAnGlobalVar>& stGetAstNodePoolGlobalVar();
+stObjectPool<stAnGlobalVarListDeclaration>& stGetAstNodePoolGlobalVarListDeclaration();
+stObjectPool<stAnGlobalVarListDeclarationElement>& stGetAstNodePoolGlobalVarListDeclarationElement();
+stObjectPool<stAnGotoStatement>& stGetAstNodePoolGotoStatement();
+stObjectPool<stAnIfStatement>& stGetAstNodePoolIfStatement();
+stObjectPool<stAnIfStatementElseBranch>& stGetAstNodePoolIfStatementElseBranch();
+stObjectPool<stAnIfStatementElseIfBranch>& stGetAstNodePoolIfStatementElseIfBranch();
+stObjectPool<stAnLabeledStatement>& stGetAstNodePoolLabeledStatement();
+stObjectPool<stAnLocalVar>& stGetAstNodePoolLocalVar();
+stObjectPool<stAnLocalVarListDeclaration>& stGetAstNodePoolLocalVarListDeclaration();
+stObjectPool<stAnLocalVarListDeclarationElement>& stGetAstNodePoolLocalVarListDeclarationElement();
+stObjectPool<stAnMemberAccessExpression>& stGetAstNodePoolMemberAccessExpression();
+stObjectPool<stAnMulDivExpression>& stGetAstNodePoolMulDivExpression();
+stObjectPool<stAnMultilineString>& stGetAstNodePoolMultilineString();
+stObjectPool<stAnMultilineStringElement>& stGetAstNodePoolMultilineStringElement();
+stObjectPool<stAnNegationExpression>& stGetAstNodePoolNegationExpression();
+stObjectPool<stAnNewExpression>& stGetAstNodePoolNewExpression();
+stObjectPool<stAnNewExpressionA>& stGetAstNodePoolNewExpressionA();
+stObjectPool<stAnNewExpressionB>& stGetAstNodePoolNewExpressionB();
+stObjectPool<stAnParameter>& stGetAstNodePoolParameter();
+stObjectPool<stAnParameterListFragment>& stGetAstNodePoolParameterListFragment();
+stObjectPool<stAnParameterListFragmentElement>& stGetAstNodePoolParameterListFragmentElement();
+stObjectPool<stAnParameterValue>& stGetAstNodePoolParameterValue();
+stObjectPool<stAnParenthesisExpression>& stGetAstNodePoolParenthesisExpression();
+stObjectPool<stAnPpConjunctionExpression>& stGetAstNodePoolPpConjunctionExpression();
+stObjectPool<stAnPpDisjunctionExpression>& stGetAstNodePoolPpDisjunctionExpression();
+stObjectPool<stAnPpExpression>& stGetAstNodePoolPpExpression();
+stObjectPool<stAnPpIfBlock>& stGetAstNodePoolPpIfBlock();
+stObjectPool<stAnPpIfBlockElseBranch>& stGetAstNodePoolPpIfBlockElseBranch();
+stObjectPool<stAnPpIfBlockElseIfBranch>& stGetAstNodePoolPpIfBlockElseIfBranch();
+stObjectPool<stAnPpNegationExpression>& stGetAstNodePoolPpNegationExpression();
+stObjectPool<stAnPpParenthesisExpression>& stGetAstNodePoolPpParenthesisExpression();
+stObjectPool<stAnPpRegionBlock>& stGetAstNodePoolPpRegionBlock();
+stObjectPool<stAnPpValue>& stGetAstNodePoolPpValue();
+stObjectPool<stAnProcedureBlock>& stGetAstNodePoolProcedureBlock();
+stObjectPool<stAnRaiseStatement>& stGetAstNodePoolRaiseStatement();
+stObjectPool<stAnRemoveHandlerStatement>& stGetAstNodePoolRemoveHandlerStatement();
+stObjectPool<stAnReturnStatement>& stGetAstNodePoolReturnStatement();
+stObjectPool<stAnSettingStatement>& stGetAstNodePoolSettingStatement();
+stObjectPool<stAnSingleSemicolon>& stGetAstNodePoolSingleSemicolon();
+stObjectPool<stAnString>& stGetAstNodePoolString();
+stObjectPool<stAnSubscriptExpression>& stGetAstNodePoolSubscriptExpression();
+stObjectPool<stAnSubscriptFragment>& stGetAstNodePoolSubscriptFragment();
+stObjectPool<stAnTryStatement>& stGetAstNodePoolTryStatement();
+stObjectPool<stAnUnaryExpression>& stGetAstNodePoolUnaryExpression();
+stObjectPool<stAnValue>& stGetAstNodePoolValue();
+stObjectPool<stAnWhileLoop>& stGetAstNodePoolWhileLoop();
+
+
+#endif // SYNTAX_TOOLS_SRC_CORE_AST_NODE_AST_NODE_POOLS_H

@@ -1,0 +1,36 @@
+Var VariableA;
+Var VariableB;
+
+
+#Region RegionA
+
+
+Function FunctionA()
+    
+    Return FieldA + FieldB;
+    
+EndFunction
+
+
+Function FunctionB()
+    
+    Return FieldA * FieldB;
+    
+EndFunction
+
+
+#EndRegion
+
+
+Procedure ProcedureC(Val ArgumentA, Val ArgumentB)
+    
+    FieldC = ArgumentA + ArgumentB;
+    
+EndProcedure
+
+
+Procedure ProcedureD(Val ArgumentA, Val ArgumentB)
+    
+    FieldD = ArgumentA * ArgumentB;
+    
+EndProcedure

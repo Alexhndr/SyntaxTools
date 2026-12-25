@@ -1,0 +1,32 @@
+#Region RegionA
+
+
+Function FunctionA()
+    
+    Return FieldA + FieldB;
+    
+EndFunction
+
+
+Function FunctionB()
+    
+    Return FieldA * FieldB;
+    
+EndFunction
+
+
+#EndRegion
+
+
+Function FunctionC(Val ArgumentA, Val ArgumentB)
+    
+    Return ArgumentA + ArgumentB;
+    
+EndFunction
+
+
+Function FunctionD(Val ArgumentA, Val ArgumentB)
+    
+    Return ArgumentA * ArgumentB;
+    
+EndFunction
